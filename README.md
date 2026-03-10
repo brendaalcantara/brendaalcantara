@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1c0f05,50:6b3a1f,100:c4956a&height=200&section=header&text=Brenda%20Bispo&fontSize=52&fontColor=f5ebe0&animation=fadeIn&fontAlignY=38&desc=Backend%20Software%20Developer%20%E2%80%A2%20Mercado%20Libre&descAlignY=58&descSize=16&descColor=d9c5a0" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1c0f05,50:6b3a1f,100:c4956a&height=200&section=header&text=Brenda%20Alc%C3%A2ntara&fontSize=46&fontColor=f5ebe0&animation=fadeIn&fontAlignY=38&desc=Backend%20Software%20Developer%20%E2%80%A2%20Mercado%20Libre&descAlignY=58&descSize=16&descColor=d9c5a0" />
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 ## 👩‍💻 About me
 
 ```yaml
-name:     Brenda Bispo
+name:     Brenda Alcântara
 from:     Itagimirim, Bahia — Brazil 🌵
 current:  Backend Software Engineer @ Mercado Libre
 team:     Full Super · Supermarket · Distributed Systems
